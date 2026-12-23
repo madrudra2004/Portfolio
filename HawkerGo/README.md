@@ -1,6 +1,10 @@
-# HawkerGo: Singapore Hawker Centre Closure & Alternative Finder
+<p align="center">
+  <img src="../assets/DS608_HawkerGO.png" alt="Project Banner" width="100%">
+</p>
 
-An interactive Streamlit dashboard that turns public NEA closure data into a tool for planning hawker centre visits and finding open alternatives nearby.
+# Singapore Hawker Centre Closure & Alternative Finder
+
+> An interactive Streamlit dashboard that turns public NEA closure data into a tool for planning hawker centre visits and finding open alternatives nearby.
 
 **Group repository:** [HawkerGO_DS608_project](https://github.com/madhurima2904/HawkerGO_DS608_project)
 
