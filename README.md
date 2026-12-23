@@ -9,13 +9,14 @@ I came into data from economics, with a soft spot for Excel sheets and a habit o
 | Project | What it does | Type |
 |---|---|---|
 | [HawkerGo](HawkerGo/) | Interactive Streamlit dashboard for Singapore hawker centre closures and nearby alternatives | Group project (DS608) |
+| [Is it a planet or not?](NASA_Exoplanets/) | Out of thousands of signals from the Kepler telescope, which ones are real planets? | Group project (DS601) |
 
-*More projects coming soon. Hopefully fewer spreadsheets, but no promises.*
+
 
 ## 🛠️ Tools I keep coming back to
 
-Python · Pandas · Plotly · Streamlit · Google Colab · GeoJSON · Git
+Python · Pandas · Plotly · Streamlit · Google Colab · GeoJSON · Git · Seaborn
 
 ## 📬 Say hello
 
-Found something here you want to talk about? Reach me on [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) or open an issue on any repo.
+Found something here you want to talk about? Reach me on [LinkedIn](https://www.linkedin.com/in/madhurimasrudra/).
