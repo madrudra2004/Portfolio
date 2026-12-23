@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/DS601_Is_It_a_Planet_or_Not.png" alt="Project Banner" width="100%">
+</p>
+
 # Is It a Planet or Not? Classifying Kepler Exoplanets with Statistical Learning
 > Out of thousands of signals from the Kepler telescope, which ones are real planets?
 
