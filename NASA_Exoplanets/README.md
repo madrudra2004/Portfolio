@@ -2,7 +2,9 @@
 > Out of thousands of signals from the Kepler telescope, which ones are real planets?
 
 **Team:** Jiang Minglan · **Madhurima Subramaniam Rudra** · Nehantha Sathesh · Nicolyne Tiana Lie
+
 **Group repository:** [Is-it-a-planet-or-not](https://github.com/mljiang2026-oss/smu-ds601-group-project)
+
 **Tech stack:** Python, pandas, NumPy, scikit-learn, statsmodels, matplotlib, seaborn, SciPy, Jupyter, Git/GitHub
 
 ---
