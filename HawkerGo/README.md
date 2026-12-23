@@ -26,3 +26,9 @@ This project was completed as part of DS608: Data Analytics for Economics in a g
 ## Screenshots
 ![Dashboard page](Dashboard_Page.png)
 ![Interactive Map and Alternate Stall Finder](Interactive_Map.png)
+
+## What I Learned
+
+- :classical_building: **Government data is cleaner than the real world.** The NEA dataset came pre-cleaned, so there was little preprocessing. I know real-world data is rarely this tidy, so I'm going in with that expectation next time.
+- :ramen: :bus: **The dashboard only covers NEA-managed centres.** Malls, food courts, and bus lines are the next step, so the tool can cover more of where people actually eat and travel.
+- :earth_asia: **First time working with spatial data.** Joining GeoJSON and MRT coordinates was new territory, and it showed me how much spatial work depends on getting the details right.
